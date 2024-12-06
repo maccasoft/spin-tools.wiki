@@ -15,8 +15,8 @@ Spin Tools currently targets and supports the following operating systems and ar
 - **The IDE**
 
 - **The Compiler**
-  - [Preprocessor](Preprocessor.md)
-    - [Predefined Macros](Predefined-Macros.md)
+  - [[Preprocessor]]
+    - [[Predefined Macros]]
 
 
 - **Command Line Compiler**
