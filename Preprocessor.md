@@ -1,5 +1,3 @@
-## Preprocessor
-
 The compiler supports preprocessor-like statements.
 
 ### #ifdef _keyword_

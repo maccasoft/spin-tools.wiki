@@ -1,4 +1,3 @@
-## Predefined Macros
 
 **\_\_P1\_\_**
 
